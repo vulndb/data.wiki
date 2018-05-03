@@ -18,8 +18,10 @@ Let's say that you want to translate the vulnerability database to Japanese. The
 8. Commit and push the new changes to your fork, they should appear in the pull request
 9. We merge your PR
 
-## Translation recommendations
-When translating `json` files, please **do not translate** the keys. For example, in [1-allowed-http-methods.json](https://github.com/vulndb/data/blob/master/db/en/1-allowed-http-methods.json):
+## Do not translate
+Do not translate the file names.
+
+Also, when translating `json` file contents, please **do not translate** the keys. For example, in [1-allowed-http-methods.json](https://github.com/vulndb/data/blob/master/db/en/1-allowed-http-methods.json):
 
 ```json
 {
