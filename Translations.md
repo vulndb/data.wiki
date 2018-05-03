@@ -24,14 +24,17 @@ Keys such as **id**, **title** and **severity** must NOT be translated.
 Also, please do NOT translate the following sections:
 
 ```json
-  "severity": "informational", # Keep informational and any other value in severity
+  "severity": "informational",
   "description": {
-    "$ref": "#/files/description/1" # Keep the file path
+    "$ref": "#/files/description/1"
   }, 
   "fix": {
     "effort": 50, 
     "guidance": {
-      "$ref": "#/files/fix/39" # Keep the file path
+      "$ref": "#/files/fix/39"
     }
   }, 
 ```
+
+ * The value of the **severity** field
+ * Any value of **$ref**
