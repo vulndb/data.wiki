@@ -6,7 +6,7 @@ Let's say that you want to translate the vulnerability database to Japanese. The
 1. Create a directory with the language code in the [db](https://github.com/vulndb/data/tree/master/db) directory. For Japanese the code is `ja`, so the directory structure will end up being `db/ja`.
 2. Copy all the contents of the `en` directory to the `db/ja` directory
 3. Translate all files in `db/ja`
-4. Send a pull request to us
+4. [Send a pull request](https://help.github.com/articles/creating-a-pull-request/) to `vulndb/data`
 5. Have someone else that speaks your language review the translation via the pull request system
 
 ## Translation recommendations
