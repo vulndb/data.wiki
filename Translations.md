@@ -10,9 +10,13 @@ Let's say that you want to translate the vulnerability database to Japanese. The
 
 1. Create a directory with the language code in the [db](https://github.com/vulndb/data/tree/master/db) directory. For Japanese the code is `ja`, so the directory structure will end up being `db/ja`.
 2. Copy all the contents of the `en` directory to the `db/ja` directory
-3. Translate all files in `db/ja`
+3. Translate five JSON files in `db/ja` and 3 markdown files in `db/ja/descriptions`
 4. [Send a pull request](https://help.github.com/articles/creating-a-pull-request/) to `vulndb/data`
 5. Have someone else that speaks your language review the translation via the pull request system
+6. At this point we will either accept or reject your partial translation. If it was accepted you will get a lot of feedback and will be able to complete the translation more easily
+7. Translate all the files in `db/ja`
+8. Commit and push the new changes to your fork, they should appear in the pull request
+9. We merge your PR
 
 ## Translation recommendations
 When translating `json` files, please **do not translate** the keys. For example, in [1-allowed-http-methods.json](https://github.com/vulndb/data/blob/master/db/en/1-allowed-http-methods.json):
