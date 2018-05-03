@@ -1,5 +1,10 @@
 The vulnerability database format supports translations. Each currently supported language is in the [db](https://github.com/vulndb/data/tree/master/db) directory.
 
+## Before translating the database
+Translating open source projects is great. Not everyone speaks English, translating the vulnerability database will make us reach more people around the world. Thanks :heart: .
+
+Most likely you want to translate the database to your language because you use a tool, such as `w3af`, which gets it's vulnerability information from https://github.com/vulndb/data/. If you want to be sure that you'll be able to use the `vulndb` translation in your favorite project, you should check the documentation or talk with the project leader. Not all projects that use `vulndb` support translations.
+
 ## How to create a new translation
 Let's say that you want to translate the vulnerability database to Japanese. These are the main steps to follow to create the translation and get it accepted:
 
